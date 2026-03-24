@@ -16,7 +16,7 @@ def survey_number(district, mandal, village):
 
     return survey_numbers
 
-district = 'Your District'
+district = 'East godavari'
 mandal = 'Your Mandal'
 village = 'Your Village'
 survey_numbers = survey_number(district, mandal, village)
